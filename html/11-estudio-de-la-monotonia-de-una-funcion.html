@@ -1,0 +1,421 @@
+<!DOCTYPE html>
+<html lang="es" id="exe-page-mx7i3cvv-up7tbb9ol">
+<head>
+<meta charset="utf-8">
+<meta name="generator" content="eXeLearning v4.0.6">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="exe-pass-score" content="5">
+<title>1.1. Estudio de la monotonía de una función | Análisis II</title>
+<link rel="icon" type="image/x-icon" href="../libs/favicon.ico">
+<meta name="description" content="Curso 2º - Enseñanza Bachillerato
+Nombre asignatura/materia: Matemáticas II">
+<script>document.querySelector("html").classList.add("js");</script><script src="../libs/jquery/jquery.min.js"> </script><script src="../libs/common_i18n.js"> </script><script src="../libs/common.js"> </script><script src="../libs/exe_export.js"> </script><script src="../libs/bootstrap/bootstrap.bundle.min.js"> </script><link rel="stylesheet" href="../libs/bootstrap/bootstrap.min.css">
+<script src="../idevices/text/text.js"></script><link rel="stylesheet" href="../idevices/text/text.css">
+<script src="../idevices/geogebra-activity/geogebra-activity.js"></script><link rel="stylesheet" href="../idevices/geogebra-activity/geogebra-activity.css">
+<script src="../libs/exe_highlighter/exe_highlighter.js"> </script>
+<link rel="stylesheet" href="../libs/exe_highlighter/exe_highlighter.css">
+<link rel="stylesheet" href="../content/css/base.css"><script src="../theme/style.js"> </script><script src="../theme/z-custom-effects.js"> </script><link rel="stylesheet" href="../theme/colores.css"><link rel="stylesheet" href="../theme/comic.css"><link rel="stylesheet" href="../theme/ejercicio.css"><link rel="stylesheet" href="../theme/libreta.css"><link rel="stylesheet" href="../theme/navegacion.css"><link rel="stylesheet" href="../theme/nota-azul.css"><link rel="stylesheet" href="../theme/retroalimentacion.css"><link rel="stylesheet" href="../theme/style.css">
+<script src="../libs/exe_math/tex-mml-svg.js"> </script>
+</head>
+<body class="exe-export exe-web-site">
+<script>document.body.className+=" js"</script>
+<div class="exe-content exe-export pre-js siteNav-hidden"><a href="#page-mx7i3cvv-up7tbb9ol" id="skipNav">Skip to content</a> <nav id="siteNav">
+<ul>
+<li> <a href="../index.html" class="main-node no-ch">Derivadas: Aplicaciones de las derivadas</a>
+</li>
+<li class="current-page-parent"> <a href="../html/1-monotonia.html" class="daddy">1. Monotonía</a>
+<ul class="other-section">
+<li class="active"> <a href="../html/11-estudio-de-la-monotonia-de-una-funcion.html" class="active no-ch">1.1. Estudio de la monotonía de una función</a>
+</li>
+<li> <a href="../html/12-extremos-relativos-de-una-funcion.html" class="daddy">1.2. Extremos relativos de una función</a>
+<ul class="other-section">
+<li> <a href="../html/ejercicios.html" class="no-ch">Ejercicios</a>
+</li>
+</ul>
+</li>
+<li> <a href="../html/13-teoremas-de-rolle-y-del-valor-medio.html" class="daddy">1.3. Teoremas de Rolle y del valor medio</a>
+<ul class="other-section">
+<li> <a href="../html/ejercicios-2.html" class="no-ch">Ejercicios</a>
+</li>
+</ul>
+</li>
+</ul>
+</li>
+<li> <a href="../html/2-curvatura.html" class="daddy">2. Curvatura</a>
+<ul class="other-section">
+<li> <a href="../html/21-curvatura-de-una-funcion.html" class="no-ch">2.1. Curvatura de una función</a>
+</li>
+<li> <a href="../html/22-definicion-de-punto-de-inflexion.html" class="daddy">2.2. Definición de punto de inflexión</a>
+<ul class="other-section">
+<li> <a href="../html/ejercicios-3.html" class="no-ch">Ejercicios</a>
+</li>
+</ul>
+</li>
+</ul>
+</li>
+<li> <a href="../html/3-especial-selectividad.html" class="no-ch">3. Especial Selectividad</a>
+</li>
+</ul>
+</nav><main id="page-mx7i3cvv-up7tbb9ol" class="page"> 
+<header class="main-header">
+<div class="package-header"><p class="package-title">Análisis II</p>
+<p class="package-subtitle">Derivadas: Aplicaciones de las derivadas</p></div>
+<div class="page-header"><h1 class="page-title">1.1. Estudio de la monotonía de una función</h1></div>
+</header><div id="page-content-page-mx7i3cvv-up7tbb9ol" class="page-content">
+<article id="block-mx7i3cvw-e6f6d4civ" class="box no-header sin-titulo">
+<header class="box-head no-icon">
+<button class="box-toggle box-toggle-on" title="Toggle content">
+<span>Toggle content</span>
+</button></header>
+<div class="box-content">
+<div id="idevice-mx7i3cvw-xxr0p54hy" class="idevice_node text" data-idevice-path="../idevices/text/" data-idevice-type="text" data-idevice-component-type="json" data-idevice-json-data="{&quot;ideviceId&quot;:&quot;idevice-mx7i3cvw-xxr0p54hy&quot;}">
+<div class="exe-text-template">
+    <p style="text-align: justify;">Cuando estamos estudiando cualquier parámetro social que utilicemos en nuestra vida cotidiana no es raro que nos importe cuando esos elementos suben o bajan, pues esas variaciones indican si la situación mejora o empeora. Además, depende del estudio que realicemos unas veces será buena idea y otras no. Por ejemplo, no es lo mismo que suba el número de las personas inscritas en el paro que las inscritas en la Seguridad Social. En el gráfico adjunto podemos ver la evolución de los precios del petróleo en un margen de 50 años y vemos fácilmente los momentos en que ha sido creciente y cuando no el precio.</p>
+<p> <img src="../content/resources/precios petroeo.jpg" alt="" height="42" width="75%" style="font-size: 1.05em; display: block; margin-left: auto; margin-right: auto;" /></p>
+<p><br /></p>
+<p>Vamos a ver como las derivadas nos ayudan a acotar esos momentos. Antes vamos a recordar la definición de función creciente y decreciente.</p>
+</div>
+</div>
+</div>
+</article><article id="block-mx7i3cvw-cji9mjzbc" class="box">
+<header class="box-head">
+<div class="box-icon exe-icon">
+<img src="../theme/icons/icon_definicion.png" alt="" style="display:block;object-fit:contain;">
+</div>
+<h1 class="box-title">Función creciente y decreciente.</h1>
+<button class="box-toggle box-toggle-on" title="Toggle content">
+<span>Toggle content</span>
+</button></header>
+<div class="box-content">
+<div id="idevice-mx7i3cvw-k8ytekmgn" class="idevice_node text" data-idevice-path="../idevices/text/" data-idevice-type="text" data-idevice-component-type="json" data-idevice-json-data="{&quot;ideviceId&quot;:&quot;idevice-mx7i3cvw-k8ytekmgn&quot;}">
+<div class="exe-text-template">
+    <table border="0" cellpadding="15" style="width: 100%; background-color: #BFEDD2;">
+<tbody>
+<tr>
+<td style="width: 100%;">
+<p>Si tenemos una función \(f(x)\)  decimos que es <b><span style="color: #007932;">creciente</span> </b>si al dibujar su gráfica de izquierda a derecha el trazo cada vez es más alto.</p>
+<p>Por tanto, es creciente si al tomar dos valores \(a\) y \(b\)  <span style="font-size: 1.05em;">cualesquiera, si \(a&lt;b\) </span><span style="font-size: 1.05em;"> entonces \(f(a) \leq f(b)\) </span><span style="font-size: 1.05em;">.</span></p>
+<p> </p>
+<p>Si tenemos una función \(f(x)\)  decimos que es <span style="color: #007932;"><b>decreciente </b></span>si al dibujar su gráfica de izquierda a derecha el trazo cada vez es más bajo.</p>
+<p>Por tanto, es decreciente si al tomar dos valores \(a\) y \(b\) cualesquiera, si \(a&lt;b\)  entonces \(f(a) \geq f(b)\). .</p>
+</td>
+</tr>
+</tbody>
+</table>
+<p>Lo más normal es que la función no sea siempre creciente o decreciente, sino que se alternen los intervalos de crecimiento y de decrecimiento.</p>
+<p><img src="../content/resources/Gráfica de monotonía cúbica.jpg" height="33" width="40%" style="font-size: 1.05em; display: block; margin-left: auto; margin-right: auto;" /></p>
+</div>
+</div>
+</div>
+</article><article id="block-mx7i3cvx-lg5ce3tol" class="box caja-azul">
+<header class="box-head">
+<div class="box-icon exe-icon">
+<img src="../theme/icons/iconogeogebra.png" alt="" style="display:block;object-fit:contain;">
+</div>
+<h1 class="box-title">Escena práctica</h1>
+<button class="box-toggle box-toggle-on" title="Toggle content">
+<span>Toggle content</span>
+</button></header>
+<div class="box-content">
+<div id="idevice-mx7i3cvx-oknt80p7l" class="idevice_node geogebra-activity" data-idevice-path="../idevices/geogebra-activity/" data-idevice-type="geogebra-activity">
+<div class="auto-geogebra auto-geogebra-ahp8j444 auto-geogebra-width-2048 auto-geogebra-height-994 language-es showSuggestionButtons0 ShowTitle0 ShowAuthor0 auto-geogebra-scale-75 auto-geogebra-evaluation-id-0 auto-geogebra-ideviceid-idevice-mx7i3cvx-oknt80p7l auto-geogebra-weight-100"><div class="auto-geogebra-instructions"><p>Observa la siguiente ventana en la que hay representada una función y la tangente en un punto cualquiera.</p>
+<p>Sabemos que la tangente en un punto coincide con la pendiente de la tangente en ese punto.</p>
+<p>Recorre la función y observa el signo que tiene la pendiente de la tangente cuando la función crece y cuando decrece.</p></div><div class="game-evaluation-ids js-hidden" data-id="idevice-mx7i3cvx-oknt80p7l" data-evaluationb="false" data-evaluationid="0"></div><p><a href="https://www.geogebra.org/m/ahp8j444" target="_blank">https://www.geogebra.org/m/ahp8j444 (Ventana nueva)</a></p><div class="auto-geogebra-author js-hidden">Luis%20Mart%EDnez,https%3A//ggbm.at/60607402,Copia%20de%20Pendiente%20de%20la%20recta%20tangente,0,Autor%EDa,0,T%EDtulo</div><div class="auto-geogebra-messages-evaluation">Actividad%20no%20completada,Actividad%20superada.%20Puntuaci%F3n%3A%20%25s,Actividad%20no%20superada.%20Puntuaci%F3n%3A%20%25s,Guardar%20la%20puntuaci%F3n,Puntuaci%F3n%20m%EDnima%20necesaria%20para%20aprobar%20esta%20actividad%3A%20%25s</div><div class="auto-geogebra-messages-scorm">La%20puntuaci%F3n%20no%20se%20puede%20guardar%20porque%20esta%20p%E1gina%20no%20forma%20parte%20de%20un%20paquete%20SCORM,Su%20puntuaci%F3n,Puntuaci%F3n,Peso,La%20%FAltima%20puntuaci%F3n%20guardada%20es</div></div>
+</div>
+</div>
+</article><article id="block-mx7i3cvx-xtbkzra7v" class="box">
+<header class="box-head">
+<div class="box-icon exe-icon">
+<img src="../theme/icons/icon_definicion.png" alt="" style="display:block;object-fit:contain;">
+</div>
+<h1 class="box-title">Relación entre derivada y monotonía.</h1>
+<button class="box-toggle box-toggle-on" title="Toggle content">
+<span>Toggle content</span>
+</button></header>
+<div class="box-content">
+<div id="idevice-mx7i3cvx-oqfoie05k" class="idevice_node text" data-idevice-path="../idevices/text/" data-idevice-type="text" data-idevice-component-type="json" data-idevice-json-data="{&quot;ideviceId&quot;:&quot;idevice-mx7i3cvx-oqfoie05k&quot;}">
+<div class="exe-text-template">
+    <p>A partir de lo anterior podemos deducir lo siguiente.</p>
+<table border="0" cellpadding="15" style="width: 100%; background-color: #BFEDD2;">
+<tbody>
+<tr>
+<td style="width: 100%;">
+<p>Si la función \(f(x)\) verifica en un punto \(x=a\) que <b>su derivada es positiva</b>, \(f'(a)&gt;0\), <b>la función es creciente</b> en dicho punto.</p>
+<p> </p>
+<p>De forma análoga, si la <b>derivada es negativa</b>, \(f'(a)&lt;0\), <b>la función es decreciente</b> en \(x=a\).</p>
+</td>
+</tr>
+</tbody>
+</table>
+<p><br /></p>
+<p>Por lo tanto, basta estudiar los intervalos en los que la función derivada es positiva o negativa para saber cuando es creciente o decreciente.</p>
+</div>
+</div>
+</div>
+</article><article id="block-mx9bptug-bc2t0ahds" class="box caja-azul ejercicio-custom">
+<header class="box-head">
+<div class="box-icon exe-icon">
+<img src="../theme/icons/icon_ejercicioresuelto.png" alt="" style="display:block;object-fit:contain;">
+</div>
+<h1 class="box-title">Ejercicio</h1>
+<button class="box-toggle box-toggle-on" title="Toggle content">
+<span>Toggle content</span>
+</button></header>
+<div class="box-content">
+<div id="idevice-1796409303638-uoot6i68h" class="idevice_node text" data-idevice-path="../idevices/text/" data-idevice-type="text" data-idevice-component-type="json" data-idevice-json-data="{&quot;ideviceId&quot;:&quot;idevice-1796409303638-uoot6i68h&quot;}">
+<div class="exe-text-template">
+    <div class="exe-text-activity"><div style="background-color: #f0f7ff; border-left: 5px solid #1565c0; border-radius: 0 6px 6px 0; padding: 16px 20px; margin: 10px 0; line-height: 1.6; color: #222222;">
+<p style="margin-top: 0;">Calcula los intervalos de crecimiento y decrecimiento de la función:</p>
+<p style="text-align: center; margin: 12px 0 4px 0;">\[f(x) = \frac{x^2}{x + 1}\]</p>
+</div><div class="iDevice_buttons feedback-button js-required"><input type="button" class="feedbacktooglebutton" value="Mostrar retroalimentación" data-text-a="Mostrar retroalimentación" data-text-b="Mostrar retroalimentación"></div><div class="feedback js-feedback js-hidden" style="display: none;"><div style="line-height: 1.6; color: #333333;">
+<h4 style="color: #1565c0; border-bottom: 1px solid #bbdefb; padding-bottom: 6px; margin-top: 10px; margin-bottom: 12px; font-size: 1.1em;">1. Dominio de la función</h4>
+<p>Al tratarse de una función racional, existe para todos los números reales excepto aquellos que anulan el denominador:</p>
+<p style="text-align: center; margin: 10px 0;">\[ x + 1 = 0 \implies x = -1 \implies \operatorname{Dom}(f) = \mathbb{R} - \{-1\} \]</p>
+<h4 style="color: #1565c0; border-bottom: 1px solid #bbdefb; padding-bottom: 6px; margin-top: 20px; margin-bottom: 12px; font-size: 1.1em;">2. Cálculo de la primera derivada y puntos críticos</h4>
+<div style="border-left: 3px solid #42a5f5; background-color: #ffffff; padding: 10px 16px; margin: 12px 0;">
+<p style="margin-top: 0;"><strong>Derivamos aplicando la regla del cociente:</strong></p>
+<p style="text-align: center;">\[ f'(x) = \frac{2x \cdot (x + 1) - x^2 \cdot 1}{(x + 1)^2} = \frac{2x^2 + 2x - x^2}{(x + 1)^2} = \frac{x^2 + 2x}{(x + 1)^2} \]</p>
+<p><strong>Hallamos los puntos donde \(\boldsymbol{f'(x) = 0}\):</strong></p>
+<p style="text-align: center; margin-bottom: 0;">\[ x^2 + 2x = 0 \implies x(x + 2) = 0 \implies \begin{cases} x = 0 \\ x + 2 = 0 \implies x = -2 \end{cases} \]</p>
+</div>
+<h4 style="color: #1565c0; border-bottom: 1px solid #bbdefb; padding-bottom: 6px; margin-top: 20px; margin-bottom: 12px; font-size: 1.1em;">3. Estudio del signo de \(f'(x)\) y monotonía</h4>
+<p>Dividimos la recta real utilizando las raíces de la derivada (\(x = -2\) y \(x = 0\)) y recordando que en \(x = -1\) la función no existe. Como el denominador \((x + 1)^2\) es siempre positivo para todo \(x \neq -1\), el signo de \(f'(x)\) depende únicamente del numerador \(x^2 + 2x\):</p>
+<!-- Diagrama lineal de signos estilo original -->
+<div style="text-align: center; margin: 16px 0;"><svg viewbox="0 0 480 115" style="max-width: 480px; width: 100%; height: auto; font-family: sans-serif; background: #ffffff; border: 1px solid #bbdefb; border-radius: 6px;"> <defs> <marker id="arrowSignBlue" viewbox="0 0 10 10" refx="8" refy="5" markerwidth="5.5" markerheight="5.5" orient="auto-start-reverse"> <path d="M 0 1 L 10 5 L 0 9 z" fill="#1565c0"></path> </marker> </defs> <!-- Recta real --> <line x1="28" y1="62" x2="452" y2="62" stroke="#1565c0" stroke-width="2.6" marker-end="url(#arrowSignBlue)"></line> <!-- Marcas de puntos críticos y discontinuidad --> <line x1="145" y1="51" x2="145" y2="73" stroke="#1565c0" stroke-width="2.4"></line> <text x="145" y="92" font-size="13.5" font-weight="bold" fill="#0d47a1" text-anchor="middle">−2</text> <circle cx="240" cy="62" r="4.5" fill="#ffffff" stroke="#d84315" stroke-width="2.2"></circle> <text x="240" y="92" font-size="13" font-weight="bold" fill="#d84315" text-anchor="middle">−1</text> <text x="240" y="106" font-size="10" fill="#d84315" text-anchor="middle">(∄ f)</text> <line x1="335" y1="51" x2="335" y2="73" stroke="#1565c0" stroke-width="2.4"></line> <text x="335" y="92" font-size="13.5" font-weight="bold" fill="#0d47a1" text-anchor="middle">0</text> <!-- Signos de f'(x) y sentido de crecimiento --> <text x="86" y="30" font-size="13.5" font-weight="bold" fill="#1565c0" text-anchor="middle">f'(x) &gt; 0</text> <text x="86" y="48" font-size="12" font-weight="bold" fill="#1565c0" text-anchor="middle">Crece ↗</text> <text x="192" y="30" font-size="13" font-weight="bold" fill="#d84315" text-anchor="middle">f'(x) &lt; 0</text> <text x="192" y="48" font-size="11.5" font-weight="bold" fill="#d84315" text-anchor="middle">Decrece ↘</text> <text x="288" y="30" font-size="13" font-weight="bold" fill="#d84315" text-anchor="middle">f'(x) &lt; 0</text> <text x="288" y="48" font-size="11.5" font-weight="bold" fill="#d84315" text-anchor="middle">Decrece ↘</text> <text x="394" y="30" font-size="13.5" font-weight="bold" fill="#1565c0" text-anchor="middle">f'(x) &gt; 0</text> <text x="394" y="48" font-size="12" font-weight="bold" fill="#1565c0" text-anchor="middle">Crece ↗</text> </svg></div>
+<table style="width: 100%; max-width: 520px; margin: 14px auto; border-collapse: collapse; text-align: center; font-size: 0.94em;">
+<thead>
+<tr style="background-color: #e3f2fd; color: #0d47a1;">
+<th style="border: 1px solid #bbdefb; padding: 8px;">Intervalo</th>
+<th style="border: 1px solid #bbdefb; padding: 8px;">Valor de prueba</th>
+<th style="border: 1px solid #bbdefb; padding: 8px;">Signo de \(f'(x)\)</th>
+<th style="border: 1px solid #bbdefb; padding: 8px;">Comportamiento de \(f(x)\)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="border: 1px solid #bbdefb; padding: 7px;">\((-\infty, -2)\)</td>
+<td style="border: 1px solid #bbdefb; padding: 7px;">\(x = -3\)</td>
+<td style="border: 1px solid #bbdefb; padding: 7px; font-weight: bold; color: #1565c0;">\(f'(-3) = \frac{3}{4} &gt; 0\)</td>
+<td style="border: 1px solid #bbdefb; padding: 7px; font-weight: bold; color: #1565c0;">Creciente ↗</td>
+</tr>
+<tr>
+<td style="border: 1px solid #bbdefb; padding: 7px;">\((-2, -1)\)</td>
+<td style="border: 1px solid #bbdefb; padding: 7px;">\(x = -1{,}5\)</td>
+<td style="border: 1px solid #bbdefb; padding: 7px; font-weight: bold; color: #d84315;">\(f'(-1{,}5) = -3 &lt; 0\)</td>
+<td style="border: 1px solid #bbdefb; padding: 7px; font-weight: bold; color: #d84315;">Decreciente ↘</td>
+</tr>
+<tr>
+<td style="border: 1px solid #bbdefb; padding: 7px;">\((-1, 0)\)</td>
+<td style="border: 1px solid #bbdefb; padding: 7px;">\(x = -0{,}5\)</td>
+<td style="border: 1px solid #bbdefb; padding: 7px; font-weight: bold; color: #d84315;">\(f'(-0{,}5) = -3 &lt; 0\)</td>
+<td style="border: 1px solid #bbdefb; padding: 7px; font-weight: bold; color: #d84315;">Decreciente ↘</td>
+</tr>
+<tr>
+<td style="border: 1px solid #bbdefb; padding: 7px;">\((0, +\infty)\)</td>
+<td style="border: 1px solid #bbdefb; padding: 7px;">\(x = 1\)</td>
+<td style="border: 1px solid #bbdefb; padding: 7px; font-weight: bold; color: #1565c0;">\(f'(1) = \frac{3}{4} &gt; 0\)</td>
+<td style="border: 1px solid #bbdefb; padding: 7px; font-weight: bold; color: #1565c0;">Creciente ↗</td>
+</tr>
+</tbody>
+</table>
+<!-- Gráfica suave de f(x) con curvas de Bézier cúbicas -->
+<div style="text-align: center; margin: 16px 0;"><svg viewbox="0 0 460 295" style="max-width: 460px; width: 100%; height: auto; font-family: sans-serif; background: #ffffff; border: 1px solid #bbdefb; border-radius: 6px;"> <defs> <marker id="arrowBlueMonSmooth" viewbox="0 0 10 10" refx="8" refy="5" markerwidth="5.5" markerheight="5.5" orient="auto-start-reverse"> <path d="M 0 1 L 10 5 L 0 9 z" fill="#455a64"></path> </marker> </defs> <!-- Rejilla suave (origen en 240, 120; sx=40, sy=18) --> <g stroke="#e3f2fd" stroke-width="1"> <line x1="40" y1="16" x2="40" y2="278"></line> <line x1="80" y1="16" x2="80" y2="278"></line> <line x1="120" y1="16" x2="120" y2="278"></line> <line x1="160" y1="16" x2="160" y2="278"></line> <line x1="280" y1="16" x2="280" y2="278"></line> <line x1="320" y1="16" x2="320" y2="278"></line> <line x1="360" y1="16" x2="360" y2="278"></line> <line x1="400" y1="16" x2="400" y2="278"></line> <line x1="22" y1="48" x2="436" y2="48"></line> <line x1="22" y1="84" x2="436" y2="84"></line> <line x1="22" y1="156" x2="436" y2="156"></line> <line x1="22" y1="192" x2="436" y2="192"></line> <line x1="22" y1="228" x2="436" y2="228"></line> <line x1="22" y1="264" x2="436" y2="264"></line> </g> <!-- Asíntota vertical x = -1 --> <line x1="200" y1="16" x2="200" y2="278" stroke="#d84315" stroke-width="1.6" stroke-dasharray="6,4"></line> <text x="193" y="32" font-size="11" font-weight="bold" fill="#d84315" text-anchor="end">A.V. x = −1</text> <!-- Ejes coordenados --> <line x1="18" y1="120" x2="438" y2="120" stroke="#455a64" stroke-width="1.4" marker-end="url(#arrowBlueMonSmooth)"></line> <text x="443" y="124" font-size="12.5" font-weight="bold" fill="#37474f">X</text> <line x1="240" y1="282" x2="240" y2="14" stroke="#455a64" stroke-width="1.4" marker-end="url(#arrowBlueMonSmooth)"></line> <text x="247" y="21" font-size="12.5" font-weight="bold" fill="#37474f">Y</text> <!-- Marcas en los ejes --> <g font-size="10.5" fill="#607d8b" text-anchor="middle"> <line x1="80" y1="117" x2="80" y2="123" stroke="#455a64"></line><text x="80" y="111">−4</text> <line x1="160" y1="117" x2="160" y2="123" stroke="#1565c0"></line><text x="160" y="111" font-weight="bold" fill="#1565c0">−2</text> <line x1="320" y1="117" x2="320" y2="123" stroke="#455a64"></line><text x="320" y="136">2</text> <line x1="400" y1="117" x2="400" y2="123" stroke="#455a64"></line><text x="400" y="136">4</text> </g> <g font-size="10.5" fill="#607d8b" text-anchor="end"> <line x1="237" y1="48" x2="243" y2="48" stroke="#455a64"></line><text x="233" y="51">4</text> <line x1="237" y1="84" x2="243" y2="84" stroke="#455a64"></line><text x="233" y="87">2</text> <line x1="237" y1="192" x2="243" y2="192" stroke="#1565c0"></line><text x="233" y="195" font-weight="bold" fill="#1565c0">−4</text> <line x1="237" y1="264" x2="243" y2="264" stroke="#455a64"></line><text x="233" y="267">−8</text> </g> <!-- Guías del máximo relativo (-2, -4) --> <line x1="160" y1="120" x2="160" y2="192" stroke="#90a4ae" stroke-width="1" stroke-dasharray="3,3"></line> <line x1="160" y1="192" x2="240" y2="192" stroke="#90a4ae" stroke-width="1" stroke-dasharray="3,3"></line> <!-- Rama izquierda (x < -1) suave mediante Bézier cúbicas --> <path d="M 32,235.9 C 58.7,224.6 85.3,213.3 112,203.8 C 128,198.1 144,192 160,192 C 168,192 176,189.3 184,208.2 C 186,212.9 188,219.0 190,232.5 C 191.3,241.5 192.7,252.6 194,278.7" fill="none" stroke="#1565c0" stroke-width="2.7" stroke-linecap="round"></path> <!-- Rama derecha (x > -1) suave mediante Bézier cúbicas --> <path d="M 206,33.3 C 207.3,59.4 208.7,70.5 210,79.5 C 212,93.0 214,99.1 216,103.8 C 224,122.7 232,120 240,120 C 260,120 280,111.4 300,103.8 C 342.7,87.7 385.3,68.8 428,50.2" fill="none" stroke="#0288d1" stroke-width="2.7" stroke-linecap="round"></path> <text x="294" y="64" font-size="12.5" font-weight="bold" fill="#0288d1">f(x) = x² / (x + 1)</text> <!-- Extremos relativos --> <circle cx="160" cy="192" r="4.8" fill="#d84315"></circle> <text x="153" y="180" font-size="11" font-weight="bold" fill="#0d47a1" text-anchor="end">Máx. (−2, −4)</text> <circle cx="240" cy="120" r="4.8" fill="#d84315"></circle> <text x="248" y="137" font-size="11" font-weight="bold" fill="#0d47a1">Mín. (0, 0)</text> </svg></div>
+<div style="background-color: #f0f7ff; border: 1px solid #64b5f6; border-radius: 6px; padding: 12px 16px; margin: 16px 0 10px 0; text-align: center; color: #0d47a1;"><strong>Conclusión final:</strong><br />La función es <strong>creciente</strong> en <strong>\(\boldsymbol{(-\infty, -2) \cup (0, +\infty)}\)</strong>.<br />La función es <strong>decreciente</strong> en <strong>\(\boldsymbol{(-2, -1) \cup (-1, 0)}\)</strong> (es decir, en \((-2, 0) - \{-1\}\)).</div>
+</div></div></div>
+</div>
+</div>
+</div>
+</article><article id="block-mx7i3cvx-ne63ogbdd" class="box caja-azul ejercicio-custom">
+<header class="box-head">
+<div class="box-icon exe-icon">
+<img src="../theme/icons/icon_ejercicioresuelto.png" alt="" style="display:block;object-fit:contain;">
+</div>
+<h1 class="box-title">Ejercicio</h1>
+<button class="box-toggle box-toggle-on" title="Toggle content">
+<span>Toggle content</span>
+</button></header>
+<div class="box-content">
+<div id="idevice-mx7i3cvx-o4hzlrwng" class="idevice_node text" data-idevice-path="../idevices/text/" data-idevice-type="text" data-idevice-component-type="json" data-idevice-json-data="{&quot;ideviceId&quot;:&quot;idevice-mx7i3cvx-o4hzlrwng&quot;}">
+<div class="exe-text-template">
+    <div class="exe-text-activity"><div style="background-color: #f0f7ff; border-left: 5px solid #1565c0; border-radius: 0 6px 6px 0; padding: 16px 20px; margin: 10px 0; line-height: 1.6; color: #222222;">
+<div style="display: flex; flex-wrap: wrap; align-items: center; gap: 20px;">
+<div style="flex: 0 0 240px; margin: 0 auto; text-align: center;"><img src="../content/resources/Aeropuerto_de_Barajas_r.jpg" alt="Terminal T4 del aeropuerto de Madrid-Barajas" style="max-width: 100%; height: auto; border-radius: 6px; border: 1px solid #bbdefb; background-color: #ffffff;" /></div>
+<div style="flex: 1 1 320px;">
+<p style="margin-top: 0px; text-align: justify;">A veces, contactan con la empresa de Ángela y Andrés para que se encarguen del estudio de una parte de un proyecto más grande. Eso les ocurrió cuando se construyó la nueva terminal del aeropuerto de Barajas en Madrid: la T4.</p>
+<p style="margin-bottom: 0px; text-align: justify;">Les pidieron que hicieran un estudio sobre el recorrido de las brisas creadas por los aires acondicionados en lo que iban a ser los techos de la terminal. Para ello tenían que estudiar los intervalos de crecimiento y decrecimiento de la función que, inicialmente, iban a seguir las volutas del techo, cuya expresión se aproximaba a \(f(x) = x^3 - 3x^2 + 5\). Halla los intervalos en los que crece y decrece.</p>
+</div>
+</div>
+</div><div class="iDevice_buttons feedback-button js-required"><input type="button" class="feedbacktooglebutton" value="Solución" data-text-a="Solución" data-text-b="Solución"></div><div class="feedback js-feedback js-hidden" style="display: none;"><div style="line-height: 1.6; color: #333333;">
+<h4 style="color: #1565c0; border-bottom: 1px solid #bbdefb; padding-bottom: 6px; margin-top: 10px; margin-bottom: 12px; font-size: 1.1em;">1. Dominio, primera derivada y puntos críticos</h4>
+<p>Como \(f(x) = x^3 - 3x^2 + 5\) es una función polinómica, es continua y derivable en todo \(\mathbb{R}\).</p>
+<div style="border-left: 3px solid #42a5f5; background-color: #ffffff; padding: 10px 16px; margin: 12px 0;">
+<p style="margin-top: 0;"><strong>Calculamos \(\boldsymbol{f'(x)}\) y factorizamos:</strong></p>
+<p style="text-align: center;">\[ f'(x) = 3x^2 - 6x = 3x(x - 2) \]</p>
+<p><strong>Igualamos \(\boldsymbol{f'(x) = 0}\) para hallar los puntos críticos:</strong></p>
+<p style="text-align: center; margin-bottom: 0;">\[ 3x(x - 2) = 0 \implies \begin{cases} x = 0 \\ x - 2 = 0 \implies x = 2 \end{cases} \]</p>
+</div>
+<h4 style="color: #1565c0; border-bottom: 1px solid #bbdefb; padding-bottom: 6px; margin-top: 20px; margin-bottom: 12px; font-size: 1.1em;">2. Estudio del signo de \(f'(x)\) y monotonía</h4>
+<p>Las raíces \(x = 0\) y \(x = 2\) dividen la recta real en tres intervalos: \((-\infty, 0)\), \((0, 2)\) y \((2, +\infty)\). Evaluamos el signo de \(f'(x)\) en cada uno de ellos:</p>
+<!-- Diagrama lineal de signos de f'(x) -->
+<div style="text-align: center; margin: 16px 0;"><svg viewbox="0 0 460 110" style="max-width: 460px; width: 100%; height: auto; font-family: sans-serif; background: #ffffff; border: 1px solid #bbdefb; border-radius: 6px;"> <defs> <marker id="arrowSignT4" viewbox="0 0 10 10" refx="8" refy="5" markerwidth="5.5" markerheight="5.5" orient="auto-start-reverse"> <path d="M 0 1 L 10 5 L 0 9 z" fill="#1565c0"></path> </marker> </defs> <!-- Recta real --> <line x1="28" y1="62" x2="432" y2="62" stroke="#1565c0" stroke-width="2.6" marker-end="url(#arrowSignT4)"></line> <!-- Marcas de puntos críticos --> <line x1="165" y1="51" x2="165" y2="73" stroke="#1565c0" stroke-width="2.4"></line> <text x="165" y="92" font-size="13.5" font-weight="bold" fill="#0d47a1" text-anchor="middle">0</text> <line x1="295" y1="51" x2="295" y2="73" stroke="#1565c0" stroke-width="2.4"></line> <text x="295" y="92" font-size="13.5" font-weight="bold" fill="#0d47a1" text-anchor="middle">2</text> <!-- Signos y flechas de crecimiento/decrecimiento --> <text x="98" y="30" font-size="13.5" font-weight="bold" fill="#1565c0" text-anchor="middle">f'(x) &gt; 0</text> <text x="98" y="48" font-size="12" font-weight="bold" fill="#1565c0" text-anchor="middle">Crece ↗</text> <text x="230" y="30" font-size="13.5" font-weight="bold" fill="#d84315" text-anchor="middle">f'(x) &lt; 0</text> <text x="230" y="48" font-size="12" font-weight="bold" fill="#d84315" text-anchor="middle">Decrece ↘</text> <text x="362" y="30" font-size="13.5" font-weight="bold" fill="#1565c0" text-anchor="middle">f'(x) &gt; 0</text> <text x="362" y="48" font-size="12" font-weight="bold" fill="#1565c0" text-anchor="middle">Crece ↗</text> </svg></div>
+<table style="width: 100%; max-width: 500px; margin: 14px auto; border-collapse: collapse; text-align: center; font-size: 0.94em;">
+<thead>
+<tr style="background-color: #e3f2fd; color: #0d47a1;">
+<th style="border: 1px solid #bbdefb; padding: 8px;">Intervalo</th>
+<th style="border: 1px solid #bbdefb; padding: 8px;">Valor de prueba</th>
+<th style="border: 1px solid #bbdefb; padding: 8px;">Signo de \(f'(x)\)</th>
+<th style="border: 1px solid #bbdefb; padding: 8px;">Comportamiento de \(f(x)\)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="border: 1px solid #bbdefb; padding: 7px;">\((-\infty, 0)\)</td>
+<td style="border: 1px solid #bbdefb; padding: 7px;">\(x = -1\)</td>
+<td style="border: 1px solid #bbdefb; padding: 7px; font-weight: bold; color: #1565c0;">\(f'(-1) = 9 &gt; 0\)</td>
+<td style="border: 1px solid #bbdefb; padding: 7px; font-weight: bold; color: #1565c0;">Creciente ↗</td>
+</tr>
+<tr>
+<td style="border: 1px solid #bbdefb; padding: 7px;">\((0, 2)\)</td>
+<td style="border: 1px solid #bbdefb; padding: 7px;">\(x = 1\)</td>
+<td style="border: 1px solid #bbdefb; padding: 7px; font-weight: bold; color: #d84315;">\(f'(1) = -3 &lt; 0\)</td>
+<td style="border: 1px solid #bbdefb; padding: 7px; font-weight: bold; color: #d84315;">Decreciente ↘</td>
+</tr>
+<tr>
+<td style="border: 1px solid #bbdefb; padding: 7px;">\((2, +\infty)\)</td>
+<td style="border: 1px solid #bbdefb; padding: 7px;">\(x = 3\)</td>
+<td style="border: 1px solid #bbdefb; padding: 7px; font-weight: bold; color: #1565c0;">\(f'(3) = 9 &gt; 0\)</td>
+<td style="border: 1px solid #bbdefb; padding: 7px; font-weight: bold; color: #1565c0;">Creciente ↗</td>
+</tr>
+</tbody>
+</table>
+<p>De este comportamiento se deduce además que la curva describe una onda con un <strong>máximo relativo</strong> en \((0, 5)\) y un <strong>mínimo relativo</strong> en \((2, 1)\).</p>
+<!-- Gráfica suave de f(x) = x^3 - 3x^2 + 5 -->
+<div style="text-align: center; margin: 16px 0;"><svg viewbox="0 0 460 285" style="max-width: 460px; width: 100%; height: auto; font-family: sans-serif; background: #ffffff; border: 1px solid #bbdefb; border-radius: 6px;"> <defs> <marker id="arrowBlueT4" viewbox="0 0 10 10" refx="8" refy="5" markerwidth="5.5" markerheight="5.5" orient="auto-start-reverse"> <path d="M 0 1 L 10 5 L 0 9 z" fill="#455a64"></path> </marker> </defs> <!-- Rejilla suave (origen en 190, 225; sx=58, sy=28) --> <g stroke="#e3f2fd" stroke-width="1"> <line x1="74" y1="16" x2="74" y2="268"></line> <line x1="132" y1="16" x2="132" y2="268"></line> <line x1="248" y1="16" x2="248" y2="268"></line> <line x1="306" y1="16" x2="306" y2="268"></line> <line x1="364" y1="16" x2="364" y2="268"></line> <line x1="422" y1="16" x2="422" y2="268"></line> <line x1="36" y1="197" x2="436" y2="197"></line> <line x1="36" y1="169" x2="436" y2="169"></line> <line x1="36" y1="141" x2="436" y2="141"></line> <line x1="36" y1="113" x2="436" y2="113"></line> <line x1="36" y1="85" x2="436" y2="85"></line> <line x1="36" y1="57" x2="436" y2="57"></line> <line x1="36" y1="29" x2="436" y2="29"></line> </g> <!-- Ejes coordenados --> <line x1="32" y1="225" x2="438" y2="225" stroke="#455a64" stroke-width="1.4" marker-end="url(#arrowBlueT4)"></line> <text x="443" y="229" font-size="12.5" font-weight="bold" fill="#37474f">X</text> <line x1="190" y1="274" x2="190" y2="14" stroke="#455a64" stroke-width="1.4" marker-end="url(#arrowBlueT4)"></line> <text x="197" y="21" font-size="12.5" font-weight="bold" fill="#37474f">Y</text> <!-- Marcas en los ejes --> <g font-size="10.5" fill="#607d8b" text-anchor="middle"> <line x1="132" y1="222" x2="132" y2="228" stroke="#455a64"></line><text x="132" y="241">−1</text> <line x1="248" y1="222" x2="248" y2="228" stroke="#455a64"></line><text x="248" y="241">1</text> <line x1="306" y1="222" x2="306" y2="228" stroke="#1565c0"></line><text x="306" y="241" font-weight="bold" fill="#1565c0">2</text> <line x1="364" y1="222" x2="364" y2="228" stroke="#455a64"></line><text x="364" y="241">3</text> </g> <g font-size="10.5" fill="#607d8b" text-anchor="end"> <line x1="187" y1="197" x2="193" y2="197" stroke="#1565c0"></line><text x="183" y="201" font-weight="bold" fill="#1565c0">1</text> <line x1="187" y1="141" x2="193" y2="141" stroke="#455a64"></line><text x="183" y="145">3</text> <line x1="187" y1="85" x2="193" y2="85" stroke="#1565c0"></line><text x="183" y="89" font-weight="bold" fill="#1565c0">5</text> <line x1="187" y1="29" x2="193" y2="29" stroke="#455a64"></line><text x="183" y="33">7</text> </g> <!-- Guías del mínimo relativo (2, 1) --> <line x1="306" y1="197" x2="306" y2="225" stroke="#90a4ae" stroke-width="1" stroke-dasharray="3,3"></line> <line x1="190" y1="197" x2="306" y2="197" stroke="#90a4ae" stroke-width="1" stroke-dasharray="3,3"></line> <!-- Tangentes horizontales en máximo y mínimo --> <line x1="158" y1="85" x2="222" y2="85" stroke="#d84315" stroke-width="1.5" stroke-dasharray="4,3"></line> <line x1="274" y1="197" x2="338" y2="197" stroke="#d84315" stroke-width="1.5" stroke-dasharray="4,3"></line> <!-- Curva f(x) = x^3 - 3x^2 + 5 (Bézier cúbica exacta) --> <path d="M 117.5,270.9 C 204.5,-240.9 291.5,522.9 378.5,11.1" fill="none" stroke="#1565c0" stroke-width="2.8" stroke-linecap="round"></path> <text x="275" y="54" font-size="12.5" font-weight="bold" fill="#1565c0">f(x) = x³ − 3x² + 5</text> <!-- Extremos relativos --> <circle cx="190" cy="85" r="4.8" fill="#d84315"></circle> <text x="180" y="72" font-size="11" font-weight="bold" fill="#0d47a1" text-anchor="end">Máx. (0, 5)</text> <circle cx="306" cy="197" r="4.8" fill="#d84315"></circle> <text x="316" y="211" font-size="11" font-weight="bold" fill="#0d47a1">Mín. (2, 1)</text> </svg></div>
+<div style="background-color: #f0f7ff; border: 1px solid #64b5f6; border-radius: 6px; padding: 12px 16px; margin: 16px 0 10px 0; text-align: center; color: #0d47a1;"><strong>Conclusión final:</strong><br />La función es <strong>creciente</strong> en el intervalo <strong>\(\boldsymbol{(-\infty, 0) \cup (2, +\infty)}\)</strong> y <strong>decreciente</strong> en el intervalo <strong>\(\boldsymbol{(0, 2)}\)</strong>.</div>
+</div></div></div>
+</div>
+</div>
+</div>
+</article>
+</div></main><div class="nav-buttons">
+<a href="../html/1-monotonia.html" title="Anterior" class="nav-button nav-button-left"><span>Anterior</span></a>
+<a href="../html/12-extremos-relativos-de-una-funcion.html" title="Siguiente" class="nav-button nav-button-right"><span>Siguiente</span></a>
+</div>
+<footer id="siteFooter"><div id="siteFooterContent"><div id="siteUserFooter"> <div><script>
+// HACKeXe - https://hackexe.tiddlyhost.com
+// Maximiza el área de lectura v2.1
+document.addEventListener("DOMContentLoaded", function() {
+    // Definir el nuevo valor de max-width
+    var newMaxWidth = '100%'; // Cambia este valor a '0%' si no quieres que el ancho cambie. Puedes poner otro %, por ejemplo '100%'
+    // Verificar si la página tiene una meta etiqueta con name="generator"
+    var hasGeneratorMeta = document.querySelector('meta[name="generator"]');
+    
+    // Si no existe la etiqueta meta con name="generator", abortar la ejecución del script
+    if (!hasGeneratorMeta) {
+   return;
+    }
+    // Identificar elementos del DOM
+    var $headerBar = $("#header");
+    var $pageTitle = $('h1');
+    var $body = $('body');
+    var $siteNav = $('#siteNav');
+    var $headerOptions = $('#header-options');
+    var $pageCounter = $('.page-counter'); // Selector para el contador de páginas
+    var $content = $('#content'); // Selector para el contenido principal
+    // Añadir transiciones suaves a los elementos que cambian de ancho
+    $content.css('transition', 'max-width 0.5s ease, width 0.5s ease');
+    $body.css('transition', 'max-width 0.5s ease');
+    // Verificar el estado almacenado para la visibilidad de la cabecera y menú
+    var isHeaderHidden = localStorage.getItem('headerHidden') === 'true';
+    // Crear el botón con lógica de flechas y aplicar estilos para fijarlo en la posición deseada
+    var $toggleButton = $('<button id="toggle-nav">' + (isHeaderHidden ? "▼" : "▲") + '</button>').css({
+   'position': 'absolute',
+   'top': '5px',
+   'right': '10px',
+   'z-index': '1000',
+   'background': 'none',
+   'border': 'none',
+   'color': 'black',
+   'fontSize': '1.5rem',
+   'cursor': 'pointer'
+    }).attr('title', isHeaderHidden ? "Restaurar área de lectura" : "Maximizar área de lectura");
+    // Añadir el botón al cuerpo de la página para asegurar que siempre esté visible y fuera del flujo normal de elementos
+    $('body').append($toggleButton);
+    // Función para alternar la visibilidad de la cabecera, el menú, el contador de páginas y otras opciones
+    function toggleHeaderAndMenu() {
+   var currentlyHidden = $headerBar.css('display') === 'none';
+   
+   if (currentlyHidden) {
+  $headerBar.show();
+  $pageTitle.show();
+  $siteNav.show();
+  $headerOptions.show();
+  $pageCounter.show(); // Mostrar el contador de páginas
+  $body.removeClass('no-nav').css('padding-top', '');
+  $content.css('max-width', ''); // Restaurar el ancho original
+  $body.css('max-width', ''); // Restaurar el ancho original
+  $content.css('width', ''); // Restaurar el ancho original
+  $toggleButton.text("▲");
+  $toggleButton.attr('title', "Maximizar área de lectura");
+  localStorage.setItem('headerHidden', false);
+   } else {
+  $headerBar.hide();
+  $pageTitle.hide();
+  $siteNav.hide();
+  $headerOptions.hide();
+  $pageCounter.hide(); // Esconder el contador de páginas
+  $body.addClass('no-nav').css('padding-top', '10px');
+  
+  // Solo aplicar max-width si no es 0%
+  if (newMaxWidth !== '0%') {
+ $content.css('max-width', newMaxWidth); // Expandir el contenido
+ $body.css('max-width', newMaxWidth); // Expandir el cuerpo
+ $content.css('width', newMaxWidth); // Expandir el contenido
+  }
+  
+  $toggleButton.text("▼");
+  $toggleButton.attr('title', "Restaurar área de lectura");
+  localStorage.setItem('headerHidden', true);
+   }
+    }
+    // Asignar evento de clic al botón
+    $toggleButton.on('click', toggleHeaderAndMenu);
+    // Inicializar el estado de la visibilidad de la cabecera, el menú y el contador de páginas
+    if (isHeaderHidden) {
+   $headerBar.hide();
+   $pageTitle.hide();
+   $siteNav.hide();
+   $headerOptions.hide();
+   $pageCounter.hide(); // Inicialmente esconder el contador de páginas
+   $body.addClass('no-nav').css('padding-top', '10px');
+   
+   // Solo aplicar max-width si no es 0%
+   if (newMaxWidth !== '0%') {
+  $content.css('max-width', newMaxWidth); // Expandir el contenido
+  $body.css('max-width', newMaxWidth); // Expandir el cuerpo
+  $content.css('width', newMaxWidth); // Expandir el contenido
+   }
+   
+   $toggleButton.text("▼");
+   $toggleButton.attr('title', "Restaurar área de lectura");
+    } else {
+   $headerBar.show();
+   $pageTitle.show();
+   $siteNav.show();
+   $headerOptions.show();
+   $pageCounter.show(); // Inicialmente mostrar el contador de páginas
+   $body.removeClass('no-nav').css('padding-top', '');
+   $content.css('max-width', ''); // Restaurar el ancho original
+   $body.css('max-width', ''); // Restaurar el ancho original
+   $content.css('width', ''); // Restaurar el ancho original
+   $toggleButton.text("▲");
+   $toggleButton.attr('title', "Maximizar área de lectura");
+    }
+});
+</script>
+</div>
+</div></div></footer>
+</div>
+<p id="made-with-eXe"> <a href="https://exelearning.net/" target="_blank" rel="noopener"> <span>Creado con eXeLearning <span>(Ventana nueva)</span></span></a></p>
+</body>
+</html>

@@ -1,0 +1,433 @@
+<!DOCTYPE html>
+<html lang="es" id="exe-page-mx7i3cvv-bbzgw64f1">
+<head>
+<meta charset="utf-8">
+<meta name="generator" content="eXeLearning v4.0.6">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="exe-pass-score" content="5">
+<title>2.1. Curvatura de una función | Análisis II</title>
+<link rel="icon" type="image/x-icon" href="../libs/favicon.ico">
+<meta name="description" content="Curso 2º - Enseñanza Bachillerato
+Nombre asignatura/materia: Matemáticas II">
+<script>document.querySelector("html").classList.add("js");</script><script src="../libs/jquery/jquery.min.js"> </script><script src="../libs/common_i18n.js"> </script><script src="../libs/common.js"> </script><script src="../libs/exe_export.js"> </script><script src="../libs/bootstrap/bootstrap.bundle.min.js"> </script><link rel="stylesheet" href="../libs/bootstrap/bootstrap.min.css">
+<script src="../idevices/text/text.js"></script><link rel="stylesheet" href="../idevices/text/text.css">
+<script src="../idevices/geogebra-activity/geogebra-activity.js"></script><link rel="stylesheet" href="../idevices/geogebra-activity/geogebra-activity.css">
+<script src="../libs/exe_highlighter/exe_highlighter.js"> </script>
+<link rel="stylesheet" href="../libs/exe_highlighter/exe_highlighter.css">
+<link rel="stylesheet" href="../content/css/base.css"><script src="../theme/style.js"> </script><script src="../theme/z-custom-effects.js"> </script><link rel="stylesheet" href="../theme/colores.css"><link rel="stylesheet" href="../theme/comic.css"><link rel="stylesheet" href="../theme/ejercicio.css"><link rel="stylesheet" href="../theme/libreta.css"><link rel="stylesheet" href="../theme/navegacion.css"><link rel="stylesheet" href="../theme/nota-azul.css"><link rel="stylesheet" href="../theme/retroalimentacion.css"><link rel="stylesheet" href="../theme/style.css">
+<script src="../libs/exe_math/tex-mml-svg.js"> </script>
+</head>
+<body class="exe-export exe-web-site">
+<script>document.body.className+=" js"</script>
+<div class="exe-content exe-export pre-js siteNav-hidden"><a href="#page-mx7i3cvv-bbzgw64f1" id="skipNav">Skip to content</a> <nav id="siteNav">
+<ul>
+<li> <a href="../index.html" class="main-node no-ch">Derivadas: Aplicaciones de las derivadas</a>
+</li>
+<li> <a href="../html/1-monotonia.html" class="daddy">1. Monotonía</a>
+<ul class="other-section">
+<li> <a href="../html/11-estudio-de-la-monotonia-de-una-funcion.html" class="no-ch">1.1. Estudio de la monotonía de una función</a>
+</li>
+<li> <a href="../html/12-extremos-relativos-de-una-funcion.html" class="daddy">1.2. Extremos relativos de una función</a>
+<ul class="other-section">
+<li> <a href="../html/ejercicios.html" class="no-ch">Ejercicios</a>
+</li>
+</ul>
+</li>
+<li> <a href="../html/13-teoremas-de-rolle-y-del-valor-medio.html" class="daddy">1.3. Teoremas de Rolle y del valor medio</a>
+<ul class="other-section">
+<li> <a href="../html/ejercicios-2.html" class="no-ch">Ejercicios</a>
+</li>
+</ul>
+</li>
+</ul>
+</li>
+<li class="current-page-parent"> <a href="../html/2-curvatura.html" class="daddy">2. Curvatura</a>
+<ul class="other-section">
+<li class="active"> <a href="../html/21-curvatura-de-una-funcion.html" class="active no-ch">2.1. Curvatura de una función</a>
+</li>
+<li> <a href="../html/22-definicion-de-punto-de-inflexion.html" class="daddy">2.2. Definición de punto de inflexión</a>
+<ul class="other-section">
+<li> <a href="../html/ejercicios-3.html" class="no-ch">Ejercicios</a>
+</li>
+</ul>
+</li>
+</ul>
+</li>
+<li> <a href="../html/3-especial-selectividad.html" class="no-ch">3. Especial Selectividad</a>
+</li>
+</ul>
+</nav><main id="page-mx7i3cvv-bbzgw64f1" class="page"> 
+<header class="main-header">
+<div class="package-header"><p class="package-title">Análisis II</p>
+<p class="package-subtitle">Derivadas: Aplicaciones de las derivadas</p></div>
+<div class="page-header"><h1 class="page-title">2.1. Curvatura de una función</h1></div>
+</header><div id="page-content-page-mx7i3cvv-bbzgw64f1" class="page-content">
+<article id="block-mx7i3cvx-de9jb5nzv" class="box no-header sin-titulo">
+<header class="box-head no-icon">
+<button class="box-toggle box-toggle-on" title="Toggle content">
+<span>Toggle content</span>
+</button></header>
+<div class="box-content">
+<div id="idevice-mx7i3cvx-7oecxngku" class="idevice_node text" data-idevice-path="../idevices/text/" data-idevice-type="text" data-idevice-component-type="json" data-idevice-json-data="{&quot;ideviceId&quot;:&quot;idevice-mx7i3cvx-7oecxngku&quot;}">
+<div class="exe-text-template">
+    <p> </p>
+<p style="text-align: justify;">Seguro que tienes la sensación de que a veces el tiempo pasa muy rápido y otras veces, sin embargo, los tiempos de espera se nos hacen eternos. Algún listo diría que el tiempo es relativo, pero es que el ser relativo es algo bastante corriente.</p>
+<p> <img src="../content/resources/papamoscas.jpeg" width="693" height="390" alt="" style="display: block; margin-left: auto; margin-right: auto;" /></p>
+<p style="text-align: justify;">Suele ocurrir que no siempre se crece o decrece con la misma intensidad. Por ejemplo, imagina que un programa de radio abre un apartado en Instagram para que los seguidores de ese programa se hagan seguidores en dicha red social. Al principio el aumento de seguidores será muy rápido, pero a medid<span style="font-size: 1.05em;">a que va pasando el tiempo el aumento cada vez será más lento. Esto pasa en muchas situaciones de la vida y, por supuesto, también en las funciones.</span></p>
+<p style="text-align: center;"><img src="../content/resources/lentillas.jpeg" width="546" height="195" alt="" style="font-size: 1.05em;" /></p>
+<p><img src="../content/resources/16654713033756.jpg" width="547" height="281" alt="" style="display: block; margin-left: auto; margin-right: auto;" /></p>
+<p> </p>
+<p style="text-align: justify;">En temas anteriores has trabajado con dos funciones concretas, la exponencial y la logarítmica. Observa en las gráficas siguientes el crecimiento de ambas funciones. En la exponencial al principio se aumenta lentamente hasta llegar al valor \(x=0\) y después comienza a aumentar mucho más rápidamente. En la logarítmica es al revés. Hasta el punto \(x=1\) aumenta muy rápidamente y después sigue aumentando pero cada vez de una forma más lenta. Eso es debido a que las dos funciones tienen distinta curvatura.</p>
+<p><img src="../content/resources/Gráficas de funciones exponencial y logarítmica.jpg" width="75%" height="37" alt="" style="display: block; margin-left: auto; margin-right: auto;" /></p>
+</div>
+</div>
+</div>
+</article><article id="block-mx7i3cvy-6tc4zq6da" class="box">
+<header class="box-head">
+<div class="box-icon exe-icon">
+<img src="../theme/icons/icon_definicion.png" alt="" style="display:block;object-fit:contain;">
+</div>
+<h1 class="box-title">Concavidad y convexidad.</h1>
+<button class="box-toggle box-toggle-on" title="Toggle content">
+<span>Toggle content</span>
+</button></header>
+<div class="box-content">
+<div id="idevice-mx7i3cvy-ncl2zbyo8" class="idevice_node text" data-idevice-path="../idevices/text/" data-idevice-type="text" data-idevice-component-type="json" data-idevice-json-data="{&quot;ideviceId&quot;:&quot;idevice-mx7i3cvy-ncl2zbyo8&quot;}">
+<div class="exe-text-template">
+    <p>La curvatura de una función estudia la forma en que esa función se curva y se mide por su relación con la tangente. Hay dos tipos de curvatura.</p>
+<table border="0" cellpadding="15" style="width: 100%; background-color: #BFEDD2;">
+<tbody>
+<tr>
+<td style="width: 100%;">
+<p>Una función se dice que es <b><span style="color: #007932;">cóncava</span> </b>en un punto si al trazar la tangente a la función en dicho punto, la función queda por debajo de la tangente en los alrededores de ese punto.</p>
+<p>Una función se dice que es <b><span style="color: #007932;">convexa</span> </b>en un punto si al trazar la tangente a la función en dicho punto, la función queda por encima de la tangente en los alrededores de ese punto.</p>
+</td>
+</tr>
+</tbody>
+</table>
+<p><img src="../content/resources/Diagrama de concavidad y convexidad.jpg" width="75%" height="26" alt="" style="display: block; margin-left: auto; margin-right: auto;" /></p>
+<p> </p>
+</div>
+</div>
+</div>
+</article><article id="block-mx7i3cvy-hi2k06gqn" class="box caja-azul">
+<header class="box-head">
+<div class="box-icon exe-icon">
+<img src="../theme/icons/iconogeogebra.png" alt="" style="display:block;object-fit:contain;">
+</div>
+<h1 class="box-title">Observa</h1>
+<button class="box-toggle box-toggle-on" title="Toggle content">
+<span>Toggle content</span>
+</button></header>
+<div class="box-content">
+<div id="idevice-mx7i3cvy-swjgorjb2" class="idevice_node geogebra-activity" data-idevice-path="../idevices/geogebra-activity/" data-idevice-type="geogebra-activity">
+<div class="auto-geogebra auto-geogebra-tkvcrebf auto-geogebra-width-2048 auto-geogebra-height-994 language-es showSuggestionButtons0 ShowTitle0 ShowAuthor0 auto-geogebra-scale-75 auto-geogebra-evaluation-id-0 auto-geogebra-ideviceid-idevice-mx7i3cvy-swjgorjb2 auto-geogebra-weight-100"><div class="auto-geogebra-instructions"><p style="text-align: justify;">En el apartado 1 del tema hemos visto como el signo de la primera derivada nos indica la monotonía de una función. Ahora veremos como la curvatura viene determinada por el signo de la segunda derivada. Recorre la función de la siguiente ventana y observa el signo de la segunda derivada.</p></div><div class="game-evaluation-ids js-hidden" data-id="idevice-mx7i3cvy-swjgorjb2" data-evaluationb="false" data-evaluationid="0"></div><p><a href="https://www.geogebra.org/m/tkvcrebf" target="_blank">https://www.geogebra.org/m/tkvcrebf (Ventana nueva)</a></p><div class="auto-geogebra-author js-hidden">Luis%20Mart%EDnez,https%3A//ggbm.at/60607523,curvatura,0,Autor%EDa,0,T%EDtulo</div><div class="auto-geogebra-messages-evaluation">Actividad%20no%20completada,Actividad%20superada.%20Puntuaci%F3n%3A%20%25s,Actividad%20no%20superada.%20Puntuaci%F3n%3A%20%25s,Guardar%20la%20puntuaci%F3n,Puntuaci%F3n%20m%EDnima%20necesaria%20para%20aprobar%20esta%20actividad%3A%20%25s</div><div class="auto-geogebra-messages-scorm">La%20puntuaci%F3n%20no%20se%20puede%20guardar%20porque%20esta%20p%E1gina%20no%20forma%20parte%20de%20un%20paquete%20SCORM,Su%20puntuaci%F3n,Puntuaci%F3n,Peso,La%20%FAltima%20puntuaci%F3n%20guardada%20es</div></div>
+</div>
+</div>
+</article><article id="block-mx7i3cvy-do998lbcq" class="box">
+<header class="box-head">
+<div class="box-icon exe-icon">
+<img src="../theme/icons/icon_definicion.png" alt="" style="display:block;object-fit:contain;">
+</div>
+<h1 class="box-title">Relación entre segunda derivada y curvatura.</h1>
+<button class="box-toggle box-toggle-on" title="Toggle content">
+<span>Toggle content</span>
+</button></header>
+<div class="box-content">
+<div id="idevice-mx7i3cvy-2ok0am4mv" class="idevice_node text" data-idevice-path="../idevices/text/" data-idevice-type="text" data-idevice-component-type="json" data-idevice-json-data="{&quot;ideviceId&quot;:&quot;idevice-mx7i3cvy-2ok0am4mv&quot;}">
+<div class="exe-text-template">
+    <table border="0" cellpadding="15" style="width: 100%; background-color: #BFEDD2;">
+<tbody>
+<tr>
+<td style="width: 100%;">
+<p>Si tenemos una función que admite, al menos, hasta la segunda derivada en un punto \(x=a\) tenemos el siguiente resultado.</p>
+<ul>
+<li>
+<p>Si \(\boldsymbol{f''(a) &gt; 0}\), la función es <b>convexa</b> en el punto \(a\).</p>
+</li>
+<li>
+<p>Si \(\boldsymbol{f''(a) &lt; 0}\), la función es <b>cóncava</b> en \(x=a\).</p>
+</li>
+</ul>
+</td>
+</tr>
+</tbody>
+</table>
+<p>Luego para estudiar los intervalos de concavidad y convexidad de una función, basta estudiar donde es positiva y negativa la segunda derivada.</p>
+</div>
+</div>
+</div>
+</article><article id="block-mxa402od-fy1m85ig3" class="box caja-azul ejercicio-custom">
+<header class="box-head">
+<div class="box-icon exe-icon">
+<img src="../theme/icons/icon_ejercicioresuelto.png" alt="" style="display:block;object-fit:contain;">
+</div>
+<h1 class="box-title">Ejercicio</h1>
+<button class="box-toggle box-toggle-on" title="Toggle content">
+<span>Toggle content</span>
+</button></header>
+<div class="box-content">
+<div id="idevice-1796456810890-ug1kdbsat" class="idevice_node text" data-idevice-path="../idevices/text/" data-idevice-type="text" data-idevice-component-type="json" data-idevice-json-data="{&quot;ideviceId&quot;:&quot;idevice-1796456810890-ug1kdbsat&quot;}">
+<div class="exe-text-template">
+    <div class="exe-text-activity"><div style="background-color: #f0f7ff; border-left: 5px solid #1565c0; border-radius: 0 6px 6px 0; padding: 16px 20px; margin: 10px 0; line-height: 1.6; color: #222222;">
+<p style="margin: 0;">Estudia los intervalos de concavidad y convexidad de la función \(f(x) = x^4 + x^3 - 3x^2 - 5x + 2\).</p>
+</div><div class="iDevice_buttons feedback-button js-required"><input type="button" class="feedbacktooglebutton" value="Mostrar retroalimentación" data-text-a="Mostrar retroalimentación" data-text-b="Mostrar retroalimentación"></div><div class="feedback js-feedback js-hidden" style="display: none;"><div style="line-height: 1.6; color: #333333;">
+<h4 style="color: #1565c0; border-bottom: 1px solid #bbdefb; padding-bottom: 6px; margin-top: 10px; margin-bottom: 12px; font-size: 1.1em;">1. Dominio y cálculo de la segunda derivada</h4>
+<p>Al tratarse de una función polinómica, \(f(x) = x^4 + x^3 - 3x^2 - 5x + 2\) es continua y derivable en todo \(\mathbb{R}\). Calculamos sus dos primeras derivadas:</p>
+<div style="border-left: 3px solid #42a5f5; background-color: #ffffff; padding: 10px 16px; margin: 12px 0;">
+<p style="margin-top: 0;"><strong>Primera derivada:</strong></p>
+<p style="text-align: center;">\[ f'(x) = 4x^3 + 3x^2 - 6x - 5 \]</p>
+<p><strong>Segunda derivada:</strong></p>
+<p style="text-align: center; margin-bottom: 0;">\[ f''(x) = 12x^2 + 6x - 6 \]</p>
+</div>
+<h4 style="color: #1565c0; border-bottom: 1px solid #bbdefb; padding-bottom: 6px; margin-top: 20px; margin-bottom: 12px; font-size: 1.1em;">2. Candidatos a puntos de inflexión (\(f''(x) = 0\))</h4>
+<div style="border-left: 3px solid #42a5f5; background-color: #ffffff; padding: 10px 16px; margin: 12px 0;">
+<p style="margin-top: 0;">Igualamos la segunda derivada a cero y simplificamos dividiendo toda la ecuación entre \(6\):</p>
+<p style="text-align: center;">\[ 12x^2 + 6x - 6 = 0 \implies 2x^2 + x - 1 = 0 \]</p>
+<p>Resolvemos la ecuación de segundo grado:</p>
+<p style="text-align: center; margin-bottom: 0;">\[ x = \frac{-1 \pm \sqrt{1^2 - 4 \cdot 2 \cdot (-1)}}{2 \cdot 2} = \frac{-1 \pm \sqrt{9}}{4} = \frac{-1 \pm 3}{4} \implies \begin{cases} x_1 = \dfrac{2}{4} = \boldsymbol{\dfrac{1}{2}} \\[10pt] x_2 = \dfrac{-4}{4} = \boldsymbol{-1} \end{cases} \]</p>
+</div>
+<h4 style="color: #1565c0; border-bottom: 1px solid #bbdefb; padding-bottom: 6px; margin-top: 20px; margin-bottom: 12px; font-size: 1.1em;">3. Estudio del signo de \(f''(x)\), curvatura y puntos de inflexión</h4>
+<p>Las raíces \(x = -1\) y \(x = \dfrac{1}{2}\) dividen la recta real en tres intervalos: \((-\infty, -1)\), \(\left(-1, \dfrac{1}{2}\right)\) y \(\left(\dfrac{1}{2}, +\infty\right)\). Evaluamos el signo de \(f''(x)\) en cada uno de ellos:</p>
+<!-- Diagrama lineal de signos de f''(x) -->
+<div style="text-align: center; margin: 16px 0;"><svg viewbox="0 0 460 118" style="max-width: 460px; width: 100%; height: auto; font-family: sans-serif; background: #ffffff; border: 1px solid #bbdefb; border-radius: 6px;"> <defs> <marker id="arrowSignCurv" viewbox="0 0 10 10" refx="8" refy="5" markerwidth="5.5" markerheight="5.5" orient="auto-start-reverse"> <path d="M 0 1 L 10 5 L 0 9 z" fill="#1565c0"></path> </marker> </defs> <!-- Recta real --> <line x1="28" y1="62" x2="432" y2="62" stroke="#1565c0" stroke-width="2.6" marker-end="url(#arrowSignCurv)"></line> <!-- Marcas de puntos de inflexión --> <line x1="160" y1="51" x2="160" y2="73" stroke="#1565c0" stroke-width="2.4"></line> <text x="160" y="94" font-size="13.5" font-weight="bold" fill="#0d47a1" text-anchor="middle">−1</text> <line x1="300" y1="51" x2="300" y2="73" stroke="#1565c0" stroke-width="2.4"></line> <text x="300" y="96" font-size="13.5" font-weight="bold" fill="#0d47a1" text-anchor="middle">½</text> <!-- Signos y curvatura --> <text x="94" y="28" font-size="13.5" font-weight="bold" fill="#1565c0" text-anchor="middle">f''(x) &gt; 0</text> <text x="94" y="47" font-size="12" font-weight="bold" fill="#1565c0" text-anchor="middle">Convexa (∪)</text> <text x="230" y="28" font-size="13.5" font-weight="bold" fill="#d84315" text-anchor="middle">f''(x) &lt; 0</text> <text x="230" y="47" font-size="12" font-weight="bold" fill="#d84315" text-anchor="middle">Cóncava (∩)</text> <text x="366" y="28" font-size="13.5" font-weight="bold" fill="#1565c0" text-anchor="middle">f''(x) &gt; 0</text> <text x="366" y="47" font-size="12" font-weight="bold" fill="#1565c0" text-anchor="middle">Convexa (∪)</text> </svg></div>
+<table style="width: 100%; max-width: 520px; margin: 14px auto; border-collapse: collapse; text-align: center; font-size: 0.94em;">
+<thead>
+<tr style="background-color: #e3f2fd; color: #0d47a1;">
+<th style="border: 1px solid #bbdefb; padding: 8px;">Intervalo</th>
+<th style="border: 1px solid #bbdefb; padding: 8px;">Valor de prueba</th>
+<th style="border: 1px solid #bbdefb; padding: 8px;">Signo de \(f''(x)\)</th>
+<th style="border: 1px solid #bbdefb; padding: 8px;">Curvatura de \(f(x)\)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="border: 1px solid #bbdefb; padding: 7px;">\((-\infty, -1)\)</td>
+<td style="border: 1px solid #bbdefb; padding: 7px;">\(x = -2\)</td>
+<td style="border: 1px solid #bbdefb; padding: 7px; font-weight: bold; color: #1565c0;">\(f''(-2) = 30 &gt; 0\)</td>
+<td style="border: 1px solid #bbdefb; padding: 7px; font-weight: bold; color: #1565c0;">Convexa (∪)</td>
+</tr>
+<tr>
+<td style="border: 1px solid #bbdefb; padding: 7px;">\(\left(-1, \dfrac{1}{2}\right)\)</td>
+<td style="border: 1px solid #bbdefb; padding: 7px;">\(x = 0\)</td>
+<td style="border: 1px solid #bbdefb; padding: 7px; font-weight: bold; color: #d84315;">\(f''(0) = -6 &lt; 0\)</td>
+<td style="border: 1px solid #bbdefb; padding: 7px; font-weight: bold; color: #d84315;">Cóncava (∩)</td>
+</tr>
+<tr>
+<td style="border: 1px solid #bbdefb; padding: 7px;">\(\left(\dfrac{1}{2}, +\infty\right)\)</td>
+<td style="border: 1px solid #bbdefb; padding: 7px;">\(x = 1\)</td>
+<td style="border: 1px solid #bbdefb; padding: 7px; font-weight: bold; color: #1565c0;">\(f''(1) = 12 &gt; 0\)</td>
+<td style="border: 1px solid #bbdefb; padding: 7px; font-weight: bold; color: #1565c0;">Convexa (∪)</td>
+</tr>
+</tbody>
+</table>
+<p>Como en ambos valores cambia el signo de \(f''(x)\), la función presenta <strong>dos puntos de inflexión</strong> en \((-1, 4)\) y \(\left(\frac{1}{2}, -\frac{17}{16}\right)\).</p>
+<!-- Gráfica suave de f(x) con regiones de curvatura -->
+<div style="text-align: center; margin: 16px 0;"><svg viewbox="0 0 460 305" style="max-width: 460px; width: 100%; height: auto; font-family: sans-serif; background: #ffffff; border: 1px solid #bbdefb; border-radius: 6px;"> <defs> <marker id="arrowBlueCurv" viewbox="0 0 10 10" refx="8" refy="5" markerwidth="5.5" markerheight="5.5" orient="auto-start-reverse"> <path d="M 0 1 L 10 5 L 0 9 z" fill="#455a64"></path> </marker> </defs> <!-- Franja central donde la curva es cóncava (-1 < x < 1/2) --> <rect x="150" y="16" width="120" height="272" fill="#fff3e0" fill-opacity="0.55"></rect> <!-- Rejilla suave (origen en 230, 195; sx=80, sy=18) --> <g stroke="#e3f2fd" stroke-width="1"> <line x1="70" y1="16" x2="70" y2="288"></line> <line x1="310" y1="16" x2="310" y2="288"></line> <line x1="390" y1="16" x2="390" y2="288"></line> <line x1="32" y1="51" x2="432" y2="51"></line> <line x1="32" y1="123" x2="432" y2="123"></line> <line x1="32" y1="267" x2="432" y2="267"></line> </g> <!-- Líneas verticales guía de los puntos de inflexión --> <line x1="150" y1="16" x2="150" y2="288" stroke="#90a4ae" stroke-width="1.2" stroke-dasharray="4,3"></line> <line x1="270" y1="16" x2="270" y2="288" stroke="#90a4ae" stroke-width="1.2" stroke-dasharray="4,3"></line> <!-- Ejes coordenados --> <line x1="28" y1="195" x2="436" y2="195" stroke="#455a64" stroke-width="1.4" marker-end="url(#arrowBlueCurv)"></line> <text x="441" y="199" font-size="12.5" font-weight="bold" fill="#37474f">X</text> <line x1="230" y1="292" x2="230" y2="14" stroke="#455a64" stroke-width="1.4" marker-end="url(#arrowBlueCurv)"></line> <text x="237" y="21" font-size="12.5" font-weight="bold" fill="#37474f">Y</text> <!-- Marcas en los ejes --> <g font-size="10.5" fill="#607d8b" text-anchor="middle"> <line x1="70" y1="192" x2="70" y2="198" stroke="#455a64"></line><text x="70" y="211">−2</text> <line x1="150" y1="192" x2="150" y2="198" stroke="#d84315"></line><text x="142" y="211" font-weight="bold" fill="#d84315">−1</text> <line x1="270" y1="192" x2="270" y2="198" stroke="#d84315"></line><text x="278" y="187" font-weight="bold" fill="#d84315">½</text> <line x1="310" y1="192" x2="310" y2="198" stroke="#455a64"></line><text x="310" y="187">1</text> <line x1="390" y1="192" x2="390" y2="198" stroke="#455a64"></line><text x="390" y="211">2</text> </g> <g font-size="10.5" fill="#607d8b" text-anchor="end"> <line x1="227" y1="51" x2="233" y2="51" stroke="#455a64"></line><text x="223" y="55">8</text> <line x1="227" y1="123" x2="233" y2="123" stroke="#455a64"></line><text x="223" y="127">4</text> <line x1="227" y1="267" x2="233" y2="267" stroke="#455a64"></line><text x="223" y="271">−4</text> </g> <!-- Etiquetas superiores de zona --> <text x="92" y="34" font-size="11" font-weight="bold" fill="#1565c0" text-anchor="middle">Convexa (∪)</text> <text x="210" y="34" font-size="11" font-weight="bold" fill="#d84315" text-anchor="middle">Cóncava (∩)</text> <text x="348" y="34" font-size="11" font-weight="bold" fill="#1565c0" text-anchor="middle">Convexa (∪)</text> <!-- Curva f(x) = x^4 + x^3 - 3x^2 - 5x + 2 (Bézier cúbicas exactas por tramos) --> <path d="M 62,24.8 C 91.3,131.8 120.7,123 150,123" fill="none" stroke="#1565c0" stroke-width="2.8" stroke-linecap="round"></path> <path d="M 150,123 C 190,123 230,153.4 270,214.1" fill="none" stroke="#d84315" stroke-width="2.8" stroke-linecap="round"></path> <path d="M 270,214.1 C 290,244.5 310,276.8 330,276.8 C 354,276.8 378,231.5 402,38.6" fill="none" stroke="#1565c0" stroke-width="2.8" stroke-linecap="round"></path> <!-- Puntos de inflexión --> <circle cx="150" cy="123" r="4.8" fill="#d84315"></circle> <text x="142" y="113" font-size="10.5" font-weight="bold" fill="#0d47a1" text-anchor="end">P.I. (−1, 4)</text> <circle cx="270" cy="214.1" r="4.8" fill="#d84315"></circle> <text x="262" y="232" font-size="10.5" font-weight="bold" fill="#0d47a1" text-anchor="end">P.I. (½, −17/16)</text> </svg></div>
+<div style="background-color: #f0f7ff; border: 1px solid #64b5f6; border-radius: 6px; padding: 12px 16px; margin: 16px 0 10px 0; text-align: center; color: #0d47a1;"><strong>Conclusión final:</strong><br />La función es <strong>cóncava</strong> (\(\cap\)) en el intervalo <strong>\(\boldsymbol{\left(-1, \dfrac{1}{2}\right)}\)</strong> y <strong>convexa</strong> (\(\cup\)) en <strong>\(\boldsymbol{(-\infty, -1) \cup \left(\dfrac{1}{2}, +\infty\right)}\)</strong>.</div>
+</div></div></div>
+</div>
+</div>
+</div>
+</article><article id="block-mx7i3cvy-nhywk8y4v" class="box caja-azul ejercicio-custom">
+<header class="box-head">
+<div class="box-icon exe-icon">
+<img src="../theme/icons/icon_ejercicioresuelto.png" alt="" style="display:block;object-fit:contain;">
+</div>
+<h1 class="box-title">Ejercicio</h1>
+<button class="box-toggle box-toggle-on" title="Toggle content">
+<span>Toggle content</span>
+</button></header>
+<div class="box-content">
+<div id="idevice-mx7i3cvy-mtftezm0d" class="idevice_node text" data-idevice-path="../idevices/text/" data-idevice-type="text" data-idevice-component-type="json" data-idevice-json-data="{&quot;ideviceId&quot;:&quot;idevice-mx7i3cvy-mtftezm0d&quot;}">
+<div class="exe-text-template">
+    <div class="exe-text-activity"><div style="background-color: #f0f7ff; border-left: 5px solid #1565c0; border-radius: 0 6px 6px 0; padding: 16px 20px; margin: 10px 0; line-height: 1.6; color: #222222;">
+<div style="display: flex; flex-wrap: wrap; align-items: center; gap: 20px;">
+<div style="flex: 1 1 320px;">
+<p style="margin-top: 0;">En un invernadero se está realizando el estudio del crecimiento de un nuevo tipo de planta. Es interesante estudiar cuándo crece más y cuándo menos; por ello, los científicos quieren analizar la curvatura de la función que han aproximado al crecimiento de la planta en las primeras semanas. Esa función viene dada por la expresión:</p>
+<p style="text-align: center; margin: 12px 0;">\[f(x) = \frac{x^4}{16} - \frac{3x^3}{8} + \frac{3x^2}{4} - \frac{x}{2} + 3\]</p>
+<p style="margin-bottom: 0;">Ayúdales hallando los intervalos de concavidad y convexidad de esa función.</p>
+</div>
+<div style="flex: 0 0 240px; margin: 0 auto; text-align: center;"><img src="../content/resources/Plantas.jpg" alt="Cultivo de plantas en un invernadero" style="max-width: 100%; height: auto; border-radius: 6px; border: 1px solid #bbdefb; background-color: #ffffff;" /></div>
+</div>
+</div><div class="iDevice_buttons feedback-button js-required"><input type="button" class="feedbacktooglebutton" value="Solución" data-text-a="Solución" data-text-b="Solución"></div><div class="feedback js-feedback js-hidden" style="display: none;"><div style="line-height: 1.6; color: #333333;">
+<h4 style="color: #1565c0; border-bottom: 1px solid #bbdefb; padding-bottom: 6px; margin-top: 10px; margin-bottom: 12px; font-size: 1.1em;">1. Dominio de estudio y cálculo de la segunda derivada</h4>
+<p>Dado que \(x\) representa el tiempo en semanas desde el inicio del experimento, estudiamos la función polinómica \(f(x)\) en el intervalo \([0, +\infty)\), donde es continua y derivable en todos sus puntos. Calculamos sus dos primeras derivadas:</p>
+<div style="border-left: 3px solid #42a5f5; background-color: #ffffff; padding: 10px 16px; margin: 12px 0;">
+<p style="margin-top: 0;"><strong>Primera derivada:</strong></p>
+<p style="text-align: center;">\[ f'(x) = \frac{4x^3}{16} - \frac{9x^2}{8} + \frac{6x}{4} - \frac{1}{2} = \frac{x^3}{4} - \frac{9x^2}{8} + \frac{3x}{2} - \frac{1}{2} \]</p>
+<p><strong>Segunda derivada:</strong></p>
+<p style="text-align: center; margin-bottom: 0;">\[ f''(x) = \frac{3x^2}{4} - \frac{18x}{8} + \frac{3}{2} = \frac{3x^2}{4} - \frac{9x}{4} + \frac{3}{2} \]</p>
+</div>
+<h4 style="color: #1565c0; border-bottom: 1px solid #bbdefb; padding-bottom: 6px; margin-top: 20px; margin-bottom: 12px; font-size: 1.1em;">2. Candidatos a puntos de inflexión (\(f''(x) = 0\))</h4>
+<div style="border-left: 3px solid #42a5f5; background-color: #ffffff; padding: 10px 16px; margin: 12px 0;">
+<p style="margin-top: 0;">Igualamos la segunda derivada a cero, multiplicamos toda la ecuación por \(4\) y dividimos entre \(3\) para simplificar:</p>
+<p style="text-align: center;">\[ \frac{3x^2}{4} - \frac{9x}{4} + \frac{3}{2} = 0 \implies 3x^2 - 9x + 6 = 0 \implies x^2 - 3x + 2 = 0 \]</p>
+<p>Resolvemos la ecuación de segundo grado resultante:</p>
+<p style="text-align: center; margin-bottom: 0;">\[ x = \frac{3 \pm \sqrt{(-3)^2 - 4 \cdot 1 \cdot 2}}{2 \cdot 1} = \frac{3 \pm \sqrt{1}}{2} = \frac{3 \pm 1}{2} \implies \begin{cases} x_1 = \dfrac{2}{2} = \boldsymbol{1} \\[10pt] x_2 = \dfrac{4}{2} = \boldsymbol{2} \end{cases} \]</p>
+</div>
+<h4 style="color: #1565c0; border-bottom: 1px solid #bbdefb; padding-bottom: 6px; margin-top: 20px; margin-bottom: 12px; font-size: 1.1em;">3. Estudio del signo de \(f''(x)\) y curvatura en \([0, +\infty)\)</h4>
+<p>Los valores \(x = 1\) y \(x = 2\) dividen el intervalo de estudio \([0, +\infty)\) en tres subintervalos: \([0, 1)\), \((1, 2)\) y \((2, +\infty)\). Evaluamos el signo de \(f''(x)\) en cada tramo:</p>
+<!-- Diagrama lineal de signos de f''(x) -->
+<div style="text-align: center; margin: 16px 0;"><svg viewbox="0 0 460 115" style="max-width: 460px; width: 100%; height: auto; font-family: sans-serif; background: #ffffff; border: 1px solid #bbdefb; border-radius: 6px;"> <defs> <marker id="arrowSignPlantConv" viewbox="0 0 10 10" refx="8" refy="5" markerwidth="5.5" markerheight="5.5" orient="auto-start-reverse"> <path d="M 0 1 L 10 5 L 0 9 z" fill="#1565c0"></path> </marker> </defs> <!-- Semirrecta [0, +inf) --> <line x1="65" y1="62" x2="432" y2="62" stroke="#1565c0" stroke-width="2.6" marker-end="url(#arrowSignPlantConv)"></line> <!-- Extremo x = 0 --> <line x1="65" y1="51" x2="65" y2="73" stroke="#1565c0" stroke-width="2.6"></line> <text x="65" y="92" font-size="13.5" font-weight="bold" fill="#0d47a1" text-anchor="middle">0</text> <!-- Punto de inflexión x = 1 --> <line x1="195" y1="51" x2="195" y2="73" stroke="#1565c0" stroke-width="2.4"></line> <text x="195" y="92" font-size="13.5" font-weight="bold" fill="#0d47a1" text-anchor="middle">1</text> <!-- Punto de inflexión x = 2 --> <line x1="315" y1="51" x2="315" y2="73" stroke="#1565c0" stroke-width="2.4"></line> <text x="315" y="92" font-size="13.5" font-weight="bold" fill="#0d47a1" text-anchor="middle">2</text> <!-- Signos y curvatura --> <text x="130" y="28" font-size="13.5" font-weight="bold" fill="#1565c0" text-anchor="middle">f''(x) &gt; 0</text> <text x="130" y="47" font-size="12" font-weight="bold" fill="#1565c0" text-anchor="middle">Convexa (∪)</text> <text x="255" y="28" font-size="13.5" font-weight="bold" fill="#d84315" text-anchor="middle">f''(x) &lt; 0</text> <text x="255" y="47" font-size="12" font-weight="bold" fill="#d84315" text-anchor="middle">Cóncava (∩)</text> <text x="372" y="28" font-size="13.5" font-weight="bold" fill="#1565c0" text-anchor="middle">f''(x) &gt; 0</text> <text x="372" y="47" font-size="12" font-weight="bold" fill="#1565c0" text-anchor="middle">Convexa (∪)</text> </svg></div>
+<table style="width: 100%; max-width: 530px; margin: 14px auto; border-collapse: collapse; text-align: center; font-size: 0.94em;">
+<thead>
+<tr style="background-color: #e3f2fd; color: #0d47a1;">
+<th style="border: 1px solid #bbdefb; padding: 8px;">Intervalo</th>
+<th style="border: 1px solid #bbdefb; padding: 8px;">Valor de prueba</th>
+<th style="border: 1px solid #bbdefb; padding: 8px;">Signo de \(f''(x)\)</th>
+<th style="border: 1px solid #bbdefb; padding: 8px;">Curvatura de \(f(x)\)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="border: 1px solid #bbdefb; padding: 7px;">\([0, 1)\)</td>
+<td style="border: 1px solid #bbdefb; padding: 7px;">\(x = 0\)</td>
+<td style="border: 1px solid #bbdefb; padding: 7px; font-weight: bold; color: #1565c0;">\(f''(0) = \frac{3}{2} &gt; 0\)</td>
+<td style="border: 1px solid #bbdefb; padding: 7px; font-weight: bold; color: #1565c0;">Convexa (hacia arriba, \(\cup\))</td>
+</tr>
+<tr>
+<td style="border: 1px solid #bbdefb; padding: 7px;">\((1, 2)\)</td>
+<td style="border: 1px solid #bbdefb; padding: 7px;">\(x = 1{,}5\)</td>
+<td style="border: 1px solid #bbdefb; padding: 7px; font-weight: bold; color: #d84315;">\(f''(1{,}5) = -\frac{3}{16} &lt; 0\)</td>
+<td style="border: 1px solid #bbdefb; padding: 7px; font-weight: bold; color: #d84315;">Cóncava (hacia abajo, \(\cap\))</td>
+</tr>
+<tr>
+<td style="border: 1px solid #bbdefb; padding: 7px;">\((2, +\infty)\)</td>
+<td style="border: 1px solid #bbdefb; padding: 7px;">\(x = 3\)</td>
+<td style="border: 1px solid #bbdefb; padding: 7px; font-weight: bold; color: #1565c0;">\(f''(3) = \frac{3}{2} &gt; 0\)</td>
+<td style="border: 1px solid #bbdefb; padding: 7px; font-weight: bold; color: #1565c0;">Convexa (hacia arriba, \(\cup\))</td>
+</tr>
+</tbody>
+</table>
+<p>En \(x = 1\) y \(x = 2\) la función cambia de curvatura, por lo que existen <strong>dos puntos de inflexión</strong> en \(\left(1,\ \dfrac{47}{16}\right) \approx (1,\ 2{,}94)\) y en \((2,\ 3)\).</p>
+<!-- Gráfica suave de f(x) ampliada verticalmente para apreciar los cambios de curvatura -->
+<div style="text-align: center; margin: 16px 0;"><svg viewbox="0 0 460 285" style="max-width: 460px; width: 100%; height: auto; font-family: sans-serif; background: #ffffff; border: 1px solid #bbdefb; border-radius: 6px;"> <defs> <marker id="arrowBluePlantConv" viewbox="0 0 10 10" refx="8" refy="5" markerwidth="5.5" markerheight="5.5" orient="auto-start-reverse"> <path d="M 0 1 L 10 5 L 0 9 z" fill="#455a64"></path> </marker> </defs> <!-- Franja central donde cambia la curvatura (1 < x < 2) --> <rect x="170" y="18" width="105" height="222" fill="#fff3e0" fill-opacity="0.55"></rect> <!-- Rejilla suave (x=0 en 65, sx=105; y=2.80 en 235, sy=280) --> <g stroke="#e3f2fd" stroke-width="1"> <line x1="170" y1="18" x2="170" y2="240"></line> <line x1="275" y1="18" x2="275" y2="240"></line> <line x1="380" y1="18" x2="380" y2="240"></line> <line x1="65" y1="207" x2="432" y2="207"></line> <line x1="65" y1="179" x2="432" y2="179"></line> <line x1="65" y1="123" x2="432" y2="123"></line> <line x1="65" y1="67" x2="432" y2="67"></line> </g> <!-- Guías verticales de los puntos de inflexión --> <line x1="170" y1="18" x2="170" y2="240" stroke="#90a4ae" stroke-width="1.2" stroke-dasharray="4,3"></line> <line x1="275" y1="18" x2="275" y2="240" stroke="#90a4ae" stroke-width="1.2" stroke-dasharray="4,3"></line> <!-- Ejes coordenados con corte en Y para mostrar el zoom vertical --> <line x1="36" y1="240" x2="436" y2="240" stroke="#455a64" stroke-width="1.4" marker-end="url(#arrowBluePlantConv)"></line> <text x="441" y="244" font-size="12.5" font-weight="bold" fill="#37474f">X</text> <line x1="65" y1="262" x2="65" y2="251" stroke="#455a64" stroke-width="1.4"></line> <polyline points="60,251 70,248 60,245 65,243" fill="none" stroke="#455a64" stroke-width="1.3"></polyline> <line x1="65" y1="243" x2="65" y2="14" stroke="#455a64" stroke-width="1.4" marker-end="url(#arrowBluePlantConv)"></line> <text x="72" y="21" font-size="12.5" font-weight="bold" fill="#37474f">Y</text> <!-- Marcas en los ejes --> <g font-size="10.5" fill="#607d8b" text-anchor="middle"> <line x1="170" y1="237" x2="170" y2="243" stroke="#d84315"></line><text x="170" y="257" font-weight="bold" fill="#d84315">1</text> <line x1="275" y1="237" x2="275" y2="243" stroke="#d84315"></line><text x="275" y="257" font-weight="bold" fill="#d84315">2</text> <line x1="380" y1="237" x2="380" y2="243" stroke="#455a64"></line><text x="380" y="257">3</text> </g> <g font-size="10.5" fill="#607d8b" text-anchor="end"> <line x1="62" y1="207" x2="68" y2="207" stroke="#455a64"></line><text x="58" y="211">2,9</text> <line x1="62" y1="179" x2="68" y2="179" stroke="#1565c0"></line><text x="58" y="183" font-weight="bold" fill="#1565c0">3,0</text> <line x1="62" y1="123" x2="68" y2="123" stroke="#455a64"></line><text x="58" y="127">3,2</text> <line x1="62" y1="67" x2="68" y2="67" stroke="#455a64"></line><text x="58" y="71">3,4</text> </g> <!-- Etiquetas de curvatura --> <text x="118" y="34" font-size="11" font-weight="bold" fill="#1565c0" text-anchor="middle">Convexa (∪)</text> <text x="222.5" y="34" font-size="11" font-weight="bold" fill="#d84315" text-anchor="middle">Cóncava (∩)</text> <text x="336" y="34" font-size="11" font-weight="bold" fill="#1565c0" text-anchor="middle">Convexa (∪)</text> <!-- Tangente horizontal en el punto de inflexión (2, 3) --> <line x1="238" y1="179" x2="312" y2="179" stroke="#d84315" stroke-width="1.4" stroke-dasharray="4,3"></line> <!-- Curva f(x) trazada por tramos suaves de Bézier cúbicas --> <path d="M 65,179 C 100,225.7 135,208.2 170,196.5" fill="none" stroke="#1565c0" stroke-width="2.8" stroke-linecap="round"></path> <path d="M 170,196.5 C 205,184.8 240,179 275,179" fill="none" stroke="#d84315" stroke-width="2.8" stroke-linecap="round"></path> <path d="M 275,179 C 320.5,179 366,195.6 411.5,52.1" fill="none" stroke="#1565c0" stroke-width="2.8" stroke-linecap="round"></path> <!-- Puntos destacados --> <circle cx="65" cy="179" r="4.2" fill="#1565c0"></circle> <text x="73" y="172" font-size="10.5" font-weight="bold" fill="#1565c0">(0, 3)</text> <circle cx="170" cy="196.5" r="4.8" fill="#d84315"></circle> <text x="164" y="218" font-size="10.5" font-weight="bold" fill="#0d47a1" text-anchor="end">P.I. (1; 2,94)</text> <circle cx="275" cy="179" r="4.8" fill="#d84315"></circle> <text x="275" y="164" font-size="10.5" font-weight="bold" fill="#0d47a1" text-anchor="middle">P.I. (2, 3)</text> </svg></div>
+<div style="background-color: #f0f7ff; border: 1px solid #64b5f6; border-radius: 6px; padding: 12px 16px; margin: 16px 0 10px 0; text-align: center; color: #0d47a1;"><strong>Conclusión final:</strong><br />Partiendo de \(x = 0\), la función es <strong>convexa</strong> (\(\cup\), hacia arriba, \(f''(x) &gt; 0\)) en el intervalo <strong>\(\boldsymbol{[0, 1) \cup (2, +\infty)}\)</strong> y <strong>cóncava</strong> (\(\cap\), hacia abajo, \(f''(x) &lt; 0\)) en el intervalo <strong>\(\boldsymbol{(1, 2)}\)</strong>.</div>
+</div></div></div>
+</div>
+</div>
+</div>
+</article>
+</div></main><div class="nav-buttons">
+<a href="../html/2-curvatura.html" title="Anterior" class="nav-button nav-button-left"><span>Anterior</span></a>
+<a href="../html/22-definicion-de-punto-de-inflexion.html" title="Siguiente" class="nav-button nav-button-right"><span>Siguiente</span></a>
+</div>
+<footer id="siteFooter"><div id="siteFooterContent"><div id="siteUserFooter"> <div><script>
+// HACKeXe - https://hackexe.tiddlyhost.com
+// Maximiza el área de lectura v2.1
+document.addEventListener("DOMContentLoaded", function() {
+    // Definir el nuevo valor de max-width
+    var newMaxWidth = '100%'; // Cambia este valor a '0%' si no quieres que el ancho cambie. Puedes poner otro %, por ejemplo '100%'
+    // Verificar si la página tiene una meta etiqueta con name="generator"
+    var hasGeneratorMeta = document.querySelector('meta[name="generator"]');
+    
+    // Si no existe la etiqueta meta con name="generator", abortar la ejecución del script
+    if (!hasGeneratorMeta) {
+   return;
+    }
+    // Identificar elementos del DOM
+    var $headerBar = $("#header");
+    var $pageTitle = $('h1');
+    var $body = $('body');
+    var $siteNav = $('#siteNav');
+    var $headerOptions = $('#header-options');
+    var $pageCounter = $('.page-counter'); // Selector para el contador de páginas
+    var $content = $('#content'); // Selector para el contenido principal
+    // Añadir transiciones suaves a los elementos que cambian de ancho
+    $content.css('transition', 'max-width 0.5s ease, width 0.5s ease');
+    $body.css('transition', 'max-width 0.5s ease');
+    // Verificar el estado almacenado para la visibilidad de la cabecera y menú
+    var isHeaderHidden = localStorage.getItem('headerHidden') === 'true';
+    // Crear el botón con lógica de flechas y aplicar estilos para fijarlo en la posición deseada
+    var $toggleButton = $('<button id="toggle-nav">' + (isHeaderHidden ? "▼" : "▲") + '</button>').css({
+   'position': 'absolute',
+   'top': '5px',
+   'right': '10px',
+   'z-index': '1000',
+   'background': 'none',
+   'border': 'none',
+   'color': 'black',
+   'fontSize': '1.5rem',
+   'cursor': 'pointer'
+    }).attr('title', isHeaderHidden ? "Restaurar área de lectura" : "Maximizar área de lectura");
+    // Añadir el botón al cuerpo de la página para asegurar que siempre esté visible y fuera del flujo normal de elementos
+    $('body').append($toggleButton);
+    // Función para alternar la visibilidad de la cabecera, el menú, el contador de páginas y otras opciones
+    function toggleHeaderAndMenu() {
+   var currentlyHidden = $headerBar.css('display') === 'none';
+   
+   if (currentlyHidden) {
+  $headerBar.show();
+  $pageTitle.show();
+  $siteNav.show();
+  $headerOptions.show();
+  $pageCounter.show(); // Mostrar el contador de páginas
+  $body.removeClass('no-nav').css('padding-top', '');
+  $content.css('max-width', ''); // Restaurar el ancho original
+  $body.css('max-width', ''); // Restaurar el ancho original
+  $content.css('width', ''); // Restaurar el ancho original
+  $toggleButton.text("▲");
+  $toggleButton.attr('title', "Maximizar área de lectura");
+  localStorage.setItem('headerHidden', false);
+   } else {
+  $headerBar.hide();
+  $pageTitle.hide();
+  $siteNav.hide();
+  $headerOptions.hide();
+  $pageCounter.hide(); // Esconder el contador de páginas
+  $body.addClass('no-nav').css('padding-top', '10px');
+  
+  // Solo aplicar max-width si no es 0%
+  if (newMaxWidth !== '0%') {
+ $content.css('max-width', newMaxWidth); // Expandir el contenido
+ $body.css('max-width', newMaxWidth); // Expandir el cuerpo
+ $content.css('width', newMaxWidth); // Expandir el contenido
+  }
+  
+  $toggleButton.text("▼");
+  $toggleButton.attr('title', "Restaurar área de lectura");
+  localStorage.setItem('headerHidden', true);
+   }
+    }
+    // Asignar evento de clic al botón
+    $toggleButton.on('click', toggleHeaderAndMenu);
+    // Inicializar el estado de la visibilidad de la cabecera, el menú y el contador de páginas
+    if (isHeaderHidden) {
+   $headerBar.hide();
+   $pageTitle.hide();
+   $siteNav.hide();
+   $headerOptions.hide();
+   $pageCounter.hide(); // Inicialmente esconder el contador de páginas
+   $body.addClass('no-nav').css('padding-top', '10px');
+   
+   // Solo aplicar max-width si no es 0%
+   if (newMaxWidth !== '0%') {
+  $content.css('max-width', newMaxWidth); // Expandir el contenido
+  $body.css('max-width', newMaxWidth); // Expandir el cuerpo
+  $content.css('width', newMaxWidth); // Expandir el contenido
+   }
+   
+   $toggleButton.text("▼");
+   $toggleButton.attr('title', "Restaurar área de lectura");
+    } else {
+   $headerBar.show();
+   $pageTitle.show();
+   $siteNav.show();
+   $headerOptions.show();
+   $pageCounter.show(); // Inicialmente mostrar el contador de páginas
+   $body.removeClass('no-nav').css('padding-top', '');
+   $content.css('max-width', ''); // Restaurar el ancho original
+   $body.css('max-width', ''); // Restaurar el ancho original
+   $content.css('width', ''); // Restaurar el ancho original
+   $toggleButton.text("▲");
+   $toggleButton.attr('title', "Maximizar área de lectura");
+    }
+});
+</script>
+</div>
+</div></div></footer>
+</div>
+<p id="made-with-eXe"> <a href="https://exelearning.net/" target="_blank" rel="noopener"> <span>Creado con eXeLearning <span>(Ventana nueva)</span></span></a></p>
+</body>
+</html>
